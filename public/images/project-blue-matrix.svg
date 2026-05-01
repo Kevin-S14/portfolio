@@ -1,0 +1,30 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#020204"/>
+  <path d="M0 0h1200v720H0z" fill="url(#g)"/>
+  <g opacity=".28" stroke="#00FFD1" stroke-width="1">
+    <path d="M120 110h960M120 190h960M120 270h960M120 350h960M120 430h960M120 510h960M120 590h960"/>
+    <path d="M160 70v580M300 70v580M440 70v580M580 70v580M720 70v580M860 70v580M1000 70v580"/>
+  </g>
+  <rect x="140" y="122" width="920" height="476" rx="18" fill="#05080D" stroke="#00FFD1" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="140" y="122" width="920" height="54" rx="18" fill="#0A1118"/>
+  <circle cx="178" cy="149" r="8" fill="#FF4D2D"/>
+  <circle cx="204" cy="149" r="8" fill="#FFD166"/>
+  <circle cx="230" cy="149" r="8" fill="#00FFD1"/>
+  <text x="274" y="156" fill="#6CEBD8" font-family="Consolas, monospace" font-size="18">blue-matrix-connect.crm</text>
+  <rect x="188" y="222" width="286" height="84" rx="10" fill="#09151C" stroke="#00FFD1" stroke-opacity=".28"/>
+  <rect x="188" y="332" width="286" height="176" rx="10" fill="#09151C" stroke="#00FFD1" stroke-opacity=".22"/>
+  <rect x="512" y="222" width="214" height="286" rx="10" fill="#0B1017" stroke="#FF4D2D" stroke-opacity=".36"/>
+  <rect x="764" y="222" width="248" height="286" rx="10" fill="#09151C" stroke="#00FFD1" stroke-opacity=".22"/>
+  <path d="M240 264h180M240 374h172M240 410h132M240 446h190M556 274h126M556 318h92M556 362h142M808 274h146M808 318h110M808 362h164M808 406h138" stroke="#9AA8B8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M602 500c90-40 108-120 56-178" stroke="#00FFD1" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="604" cy="500" r="14" fill="#00FFD1"/>
+  <circle cx="658" cy="322" r="14" fill="#FF4D2D"/>
+  <text x="188" y="562" fill="#F4F7FB" font-family="Consolas, monospace" font-size="34" font-weight="700">Blue Matrix Connect</text>
+  <defs>
+    <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(866 137) rotate(132) scale(689 1040)">
+      <stop stop-color="#00FFD1" stop-opacity=".18"/>
+      <stop offset=".42" stop-color="#FF4D2D" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#020204" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

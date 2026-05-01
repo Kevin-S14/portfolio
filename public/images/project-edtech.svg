@@ -1,0 +1,13 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#020204"/>
+  <rect x="184" y="116" width="832" height="476" rx="18" fill="#05080D" stroke="#00FFD1" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M184 194h832" stroke="#00FFD1" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="238" y="250" width="292" height="248" rx="14" fill="#081019" stroke="#FF4D2D" stroke-opacity=".3"/>
+  <path d="M288 310h192M288 356h142M288 402h176M288 448h120" stroke="#9AA8B8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="590" y="250" width="130" height="130" rx="16" fill="#07151C" stroke="#00FFD1" stroke-opacity=".28"/>
+  <rect x="748" y="250" width="130" height="130" rx="16" fill="#07151C" stroke="#00FFD1" stroke-opacity=".28"/>
+  <rect x="590" y="408" width="288" height="90" rx="16" fill="#07151C" stroke="#00FFD1" stroke-opacity=".22"/>
+  <path d="M625 315l24 24 46-56M783 315l24 24 46-56" stroke="#00FFD1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M630 453h194" stroke="#FF4D2D" stroke-width="10" stroke-linecap="round"/>
+  <text x="238" y="556" fill="#F4F7FB" font-family="Consolas, monospace" font-size="34" font-weight="700">Results Education Portal</text>
+</svg>

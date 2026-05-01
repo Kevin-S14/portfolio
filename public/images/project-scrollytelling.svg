@@ -1,0 +1,11 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#020204"/>
+  <circle cx="614" cy="320" r="178" fill="#00FFD1" fill-opacity=".06" stroke="#00FFD1" stroke-opacity=".3" stroke-width="2"/>
+  <circle cx="614" cy="320" r="112" fill="#FF4D2D" fill-opacity=".08" stroke="#FF4D2D" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M286 510c84-170 190-260 318-270 126-10 226 54 310 190" stroke="#00FFD1" stroke-width="6" stroke-linecap="round"/>
+  <path d="M332 188h536M332 230h380" stroke="#9AA8B8" stroke-width="11" stroke-linecap="round"/>
+  <rect x="250" y="126" width="700" height="468" rx="20" stroke="#00FFD1" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M600 214l82 106-82 106-82-106 82-106Z" fill="#07151C" stroke="#FF4D2D" stroke-width="4"/>
+  <path d="M600 214v212M518 320h164" stroke="#00FFD1" stroke-opacity=".5" stroke-width="3"/>
+  <text x="300" y="560" fill="#F4F7FB" font-family="Consolas, monospace" font-size="34" font-weight="700">Scrollytelling Portfolio</text>
+</svg>
